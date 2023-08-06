@@ -1,0 +1,1 @@
+You can download our modpack on [Modrinth](https://modrinth.com/modpack/techno)
